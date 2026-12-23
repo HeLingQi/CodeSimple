@@ -1,5 +1,7 @@
 # CodeSimple
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 CodeSimple ,基于Bootstrap的单栏响应式主题，移植于wordpress主题Simple , 经二次优化修改的 typecho 主题,目前版本号为1.2.
 
 ##在线预览##
